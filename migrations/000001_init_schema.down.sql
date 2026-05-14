@@ -1,0 +1,3 @@
+DROP TABLE IF EXISTS warehouses;
+DROP TABLE IF EXISTS customers;
+DROP TABLE IF EXISTS users;
